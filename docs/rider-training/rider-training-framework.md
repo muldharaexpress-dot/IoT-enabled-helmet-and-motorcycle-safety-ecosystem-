@@ -4,7 +4,7 @@
 Tiered training: Primary → Secondary → Advanced (High level)
 Delivered by a Motorcycle Riders Academy run by a manufacturer consortium (Honda, Yamaha, Suzuki, TVS, Bajaj and others) under a Motorcycle Safety Initiative.
 
-> **Status:** Working draft v0.1 (18 Nov 2026). This is a framework for discussion with the Road Transport and Highways Division, BRTA and consortium members. It is **not** an approved curriculum. Hour counts and pass marks are proposals. Section 9 lists every point that still needs official confirmation before anyone cites it.
+> **Status:** Working draft v0.1 (date to be confirmed; it cites the RSF 2025 annual report, published 10 Jan 2026). This is a framework for discussion with the Road Transport and Highways Division, BRTA and consortium members. It is **not** an approved curriculum. Hour counts and pass marks are proposals. Section 9 lists every point that still needs official confirmation before anyone cites it.
 
 ---
 
@@ -15,8 +15,8 @@ Delivered by a Motorcycle Riders Academy run by a manufacturer consortium (Honda
 | Road deaths, Bangladesh, 2024 | 7,294 deaths, 12,019 injuries in 6,927 crashes | Road Safety Foundation (RSF) annual report 2024, reported by Prothom Alo, Dhaka Tribune, The Financial Express |
 | Motorcycle deaths, 2024 | 2,609 deaths (≈35.8% of road deaths) in 2,761 crashes | RSF 2024, same reports |
 | Other 2024 count | 8,543 total deaths; 2,570 motorcycle deaths | Bangladesh Jatri Kalyan Samity (BJKS), 4 Jan 2025 |
-| Trend (RSF) | Motorcycle deaths 2,487 (2023) → 2,609 (2024) → 2,671 (2025) | RSF data, reported by UNB |
-| Global target | Cut road traffic deaths **and injuries** by at least 50% by 2030 | UN GA Resolution A/RES/74/299 (31 Aug 2020); SDG target 3.6 |
+| Trend (RSF) | Motorcycle deaths 2,487 (2023) → 2,609 (2024) → 2,671 (2025; another RSF tally gives 2,672) | RSF data, reported by UNB |
+| Global target | Cut road traffic deaths **and injuries** by at least 50% by 2030 | UN GA Resolution A/RES/74/299 (31 Aug 2020). It extends SDG target 3.6, which originally said "by 2020", to 2030 |
 | Age group at risk (LMICs) | People aged 15–34 make up over 60% of powered two- and three-wheeler deaths | WHO news release, 10 Oct 2022 (launch of PTW manual, 2nd ed.) |
 
 **How to read these figures.** RSF and BJKS count deaths from newspaper reports, so their totals differ, and neither is an official police or health figure. In formal submissions, cite the organisation and year, and where possible add the BRTA/police figure and the WHO *Global Status Report on Road Safety* estimate (the WHO estimate is usually much higher than media-based counts).
@@ -84,7 +84,7 @@ Delivered by a Motorcycle Riders Academy run by a manufacturer consortium (Honda
 ### Level 3 — ADVANCED (High level / Instructor / Specialist)
 *Full module tables, assessment and entry rules:* [Level 3 Advanced Curriculum](level-3-advanced-curriculum.md).
 Three streams:
-- **3A Advanced Rider** (about 16 h): higher-capacity machines (the 2023 draft policy allowed up to 500 cc+ for the industry), cornering lines, emergency avoidance at higher speeds, group riding.
+- **3A Advanced Rider** (about 16 h): higher-capacity machines, cornering lines, emergency avoidance at higher speeds, group riding.
 - **3B Instructor (RiderCoach) Certification** (proposed **≥ 60 h**, modelled on international instructor-preparation courses): teaching methods, range management, risk-awareness coaching, assessment calibration, first aid. Instructors renew every 2 years, with audited teaching sessions.
 - **3C Specialist:** police and emergency escort riders, fleet safety managers (with ISO 39001:2012 *Road traffic safety management systems* as the management reference).
 
@@ -108,7 +108,7 @@ Three streams:
 
 - **Motorcycle Safety Initiative Board:** representatives of member manufacturers and distributors, BRTA, the Road Transport and Highways Division, Police (Traffic), BUET Accident Research Institute (ARI), and a road-safety NGO.
 - **Existing industry programmes to build on (publicly reported):**
-  - Bangladesh Honda Pvt. Ltd.: Safety Riding Department set up in 2019. Instructors trained at Honda's traffic education centre in Japan. Reported to have trained more than 4,000 riders.
+  - Bangladesh Honda Pvt. Ltd.: Safety Riding Department set up in 2019. Instructors trained at Honda's traffic education centre in Japan. Number of riders trained not yet confirmed.
   - Yamaha (ACI Motors): "Yamaha Riding Academy" and women-rider training events (2017).
   - Suzuki: "Suzuki Riding School" campaign (Banani, Dhaka).
   - TVS, Bajaj and others: *programme details still to be collected*.
@@ -148,7 +148,7 @@ Three streams:
 2. Whether the Motorcycle Movement/Operation Policy 2023 was finalised and gazetted, and its final wording.
 3. BRTA's current licence categories and learner-licence rules for motorcycles.
 4. The current BSTI helmet standard (number and year), and whether UN Regulation No. 22 (series 06) is accepted.
-5. Whether Bangladesh requires ABS or CBS on new motorcycles (India, for comparison, required ABS above 125 cc and CBS at or below 125 cc from April 2019). *Check with BRTA/BSTI.*
+5. Whether Bangladesh requires ABS or CBS on new motorcycles. For comparison, India's 16 Mar 2016 rule (G.S.R. 310(E)) requires ABS above 125 cc and ABS or CBS at 125 cc and below, for new models from 1 Apr 2018 and all models from 1 Apr 2019. A 2025 Indian draft (ABS on all new two-wheelers from 1 Jan 2026) has no confirmed final notification. *Check with BRTA/BSTI.*
 6. Official (police/BRTA) motorcycle death figures for 2024–2025, and the WHO GSRS estimate for Bangladesh.
 7. Which data protection law applies, and its status.
 8. Programme details and training figures for TVS, Bajaj and other consortium members, confirmed directly by each company.
@@ -161,6 +161,8 @@ Three streams:
 - Road Safety Foundation 2024 report, reported by: Prothom Alo — https://en.prothomalo.com/bangladesh/m4kzejfpvx ; Dhaka Tribune — https://www.dhakatribune.com/bangladesh/370317/report-bangladesh-witnessed-7-294-road-accident ; The Financial Express — https://thefinancialexpress.com.bd/home/tk-218-billion-human-resources-lost-as-7294-killed-rsf
 - UNB, RSF and BJKS figures — https://unb.com.bd/category/Bangladesh/bangladesh-witnessed-7294-road-accident-deaths-in-2024-report/150760
 - UN GA Resolution A/RES/74/299 — https://digitallibrary.un.org/record/3879711/files/A_RES_74_299-EN.pdf
+- UN high-level meeting progress declaration on road safety (July 2026) — https://cdn.who.int/media/docs/default-source/documents/health-topics/road-traffic-injuries/progress-declaration-on-road-safety-july-2026.pdf
+- India, Central Motor Vehicles (Third Amendment) Rules 2016, G.S.R. 310(E) — https://cgtransport.gov.in/GadgetPDF_File/16032016_Notification_No_G_S_R_310_E_dated_16th_March_2016_regarding_ABS_and_CBS_in_two_wheelers_0.pdf
 - WHO, *Powered two- and three-wheeler safety*, 2nd ed., 2022 — https://www.who.int/publications/i/item/9789240060562
 - WHO news release, 10 Oct 2022 — https://www.who.int/news/item/10-10-2022-new-global-guidelines-to-curb-motorcycle-crash-deaths
 - EU Directive 2006/126/EC, Art. 4 — https://legislation.gov.uk/eudr/2006/126/article/4/2012-11-21 (check against the consolidated EUR-Lex text)
